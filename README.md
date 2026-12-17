@@ -3,6 +3,8 @@
   <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/header-light.svg" alt="Michael Gasperini, independent developer" width="880">
 </picture>
 
+# Michael Gasperini
+
 Independent developer. I build open-source tooling for AI coding agents, editor extensions and
 local-first applications. I also run [Mikesoft](https://mikesoft.it), the studio where I build
 websites and web applications for clients in Italy.
@@ -29,6 +31,28 @@ websites and web applications for clients in Italy.
   and model access for opencode. 1,500+ npm downloads per month.
 - **[chutes-media-mcp](https://github.com/TheStreamCode/chutes-media-mcp)**: MCP server and CLI for image,
   video, music and speech generation. 400+ npm downloads per month.
+
+## More open source work
+
+- **DeepSeek Harness**: [Abyssal Whale theme](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale)
+  and [Muse Code provider](https://github.com/TheStreamCode/dsh-muse-code).
+- **Muse Code integrations**: [Hermes Agent](https://github.com/TheStreamCode/hermes-muse-code),
+  [OpenClaw](https://github.com/TheStreamCode/openclaw-muse-code) and
+  [opencode](https://github.com/TheStreamCode/opencode-muse-auth).
+- **Standalone VS Code launchers**: [Antigravity CLI](https://github.com/TheStreamCode/antigravity-cli-launcher),
+  [Codex CLI](https://github.com/TheStreamCode/codex-cli-launcher),
+  [GitHub Copilot CLI](https://github.com/TheStreamCode/github-copilot-cli-launcher),
+  [Grok Build](https://github.com/TheStreamCode/grok-build-launcher),
+  [Kilo CLI](https://github.com/TheStreamCode/vscode-kilo-cli-launcher) and
+  [Kimi Code CLI](https://github.com/TheStreamCode/vscode-kimi-code-cli-launcher).
+- **Other tools**: [Agentic R&D skill](https://github.com/TheStreamCode/agentic-rd-skill),
+  [Chutes model provider for VS Code](https://github.com/TheStreamCode/chutes-model-provider-vscode),
+  [Chutes usage monitor for VS Code](https://github.com/TheStreamCode/chutes-usage-vscode),
+  [Copilot BYOK Switcher](https://github.com/TheStreamCode/copilot-byok-switcher),
+  [Discord Management MCP](https://github.com/TheStreamCode/discord-management-mcp),
+  [EasyPIVA](https://github.com/TheStreamCode/easypiva),
+  [Hermes Chutes provider](https://github.com/TheStreamCode/hermes-chutes-provider) and
+  [OpenClaw Command Code](https://github.com/TheStreamCode/openclaw-command-code).
 
 ## Open source
 
