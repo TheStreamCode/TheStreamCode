@@ -9,6 +9,7 @@ This repository renders the GitHub profile page for [TheStreamCode](https://gith
 - `README.md` is the rendered profile page.
 - `assets/` holds the artwork used by the page.
 - `assets/avatar.svg` is the animated DiceBear Voxel Art avatar used in the header.
+- `assets/underline-light.svg` and `assets/underline-dark.svg` draw the title underline.
 - `scripts/generate-profile-stats.mjs` regenerates the statistics block.
 - `.github/workflows/` lints Markdown and refreshes the statistics.
 

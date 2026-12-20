@@ -1,6 +1,11 @@
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/avatar.svg" alt="" width="64" height="64" align="middle">
+  <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/avatar.svg" alt="" width="64" align="absmiddle">
   TheStreamCode
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/underline-dark.svg">
+    <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/underline-light.svg" alt="" width="273" height="14">
+  </picture>
 </h1>
 
 <p align="center">
@@ -13,9 +18,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/9-VS_Code_extensions-57606a?style=flat-square&labelColor=1f6feb" alt="9 VS Code extensions">
-  <img src="https://img.shields.io/badge/57,000%2B-Open_VSX_downloads-57606a?style=flat-square&labelColor=1f6feb" alt="57,000+ Open VSX downloads">
-  <img src="https://img.shields.io/badge/5,800-Marketplace_installs-57606a?style=flat-square&labelColor=1f6feb" alt="5,800 Marketplace installs">
-  <img src="https://img.shields.io/badge/2,000%2B-community_members-57606a?style=flat-square&labelColor=1f6feb" alt="2,000+ community members">
+  <img src="https://img.shields.io/badge/66,000%2B-Open_VSX_downloads-57606a?style=flat-square&labelColor=1f6feb" alt="66,000+ Open VSX downloads">
+  <img src="https://img.shields.io/badge/6,500-Marketplace_installs-57606a?style=flat-square&labelColor=1f6feb" alt="6,500 Marketplace installs">
+  <img src="https://img.shields.io/badge/2,600%2B-community_members-57606a?style=flat-square&labelColor=1f6feb" alt="2,600+ community members">
 </p>
 
 Independent developer. I build open-source tooling for AI coding agents, editor extensions and local-first applications. I also run [Mikesoft](https://mikesoft.it), the studio where I work remotely with clients in Italy and worldwide, building websites and web applications.
@@ -25,12 +30,12 @@ Independent developer. I build open-source tooling for AI coding agents, editor 
 ### [super-cli](https://github.com/TheStreamCode/super-cli)
 
 One VS Code sidebar and terminal for more than 30 coding agents, with zero runtime dependencies and no telemetry.<br>
-<sub>10,500+ downloads on [Open VSX](https://open-vsx.org/extension/mikesoft/vscode-super-cli)</sub>
+<sub>11,000+ downloads on [Open VSX](https://open-vsx.org/extension/mikesoft/vscode-super-cli)</sub>
 
 ### [chutes-build](https://github.com/TheStreamCode/chutes-build)
 
 Privacy-first coding agent for the Chutes ecosystem, with no telemetry and no self-update.<br>
-<sub>3,000+ npm downloads per month</sub>
+<sub>3,500+ npm downloads per month</sub>
 
 ### [keysoft](https://github.com/TheStreamCode/keysoft)
 
@@ -40,17 +45,17 @@ Offline-first password manager for Android, with no accounts and no cloud.<br>
 ### [mikesoft-teamvault](https://github.com/TheStreamCode/mikesoft-teamvault)
 
 Private document management for WordPress with granular permissions and audit logs.<br>
-<sub>3,000+ downloads on [WordPress.org](https://wordpress.org/plugins/mikesoft-teamvault/)</sub>
+<sub>4,500+ downloads on [WordPress.org](https://wordpress.org/plugins/mikesoft-teamvault/)</sub>
 
 ### [opencode-muse-auth](https://github.com/TheStreamCode/opencode-muse-auth)
 
 Muse Code authentication and model access for opencode.<br>
-<sub>1,500+ npm downloads per month</sub>
+<sub>400+ npm downloads per month</sub>
 
 ### [chutes-media-mcp](https://github.com/TheStreamCode/chutes-media-mcp)
 
 MCP server and CLI for image, video, music and speech generation.<br>
-<sub>400+ npm downloads per month</sub>
+<sub>600+ npm downloads per month</sub>
 
 ## More open source work
 
