@@ -22,3 +22,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Replace the selected work table with a list, which no longer forces awkward wrapping at any width.
 - Move selected work directly under the intro and collapse the contact list into one line.
 - Remove the repository-language chart and its generation, keeping a single activity chart.
+- Rebuild the README layout with TheStreamCode as the primary name, an animated DiceBear avatar, a
+  centered introduction and a typographic project index.
+- State that Mikesoft works remotely with clients in Italy and worldwide.

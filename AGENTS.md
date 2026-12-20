@@ -7,7 +7,8 @@ These instructions apply to the entire repository.
 This repository renders the GitHub profile page for [TheStreamCode](https://github.com/TheStreamCode).
 
 - `README.md` is the rendered profile page.
-- `assets/` holds the header images used by the page.
+- `assets/` holds the artwork used by the page.
+- `assets/avatar.svg` is the animated DiceBear Voxel Art avatar used in the header.
 - `scripts/generate-profile-stats.mjs` regenerates the statistics block.
 - `.github/workflows/` lints Markdown and refreshes the statistics.
 
