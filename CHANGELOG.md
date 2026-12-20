@@ -25,3 +25,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Rebuild the README layout with TheStreamCode as the primary name, an animated DiceBear avatar, a
   centered introduction and a typographic project index.
 - State that Mikesoft works remotely with clients in Italy and worldwide.
+- Add a gradient underline to the display name, align the title with the avatar, and keep the avatar
+  background transparent.
+- Refresh GitHub auth, download, install and community counts from current sources.
