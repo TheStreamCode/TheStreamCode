@@ -2,10 +2,12 @@
   <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/avatar.svg" alt="" width="64" align="absmiddle">
   TheStreamCode
   <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/underline-dark.svg">
-    <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/underline-light.svg" alt="" width="273" height="14">
-  </picture>
+  <sup>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/underline-dark.svg">
+      <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/underline-light.svg" alt="" width="273" height="4" align="top">
+    </picture>
+  </sup>
 </h1>
 
 <p align="center">
