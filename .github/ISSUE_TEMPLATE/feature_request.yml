@@ -1,0 +1,25 @@
+name: Profile suggestion
+description: Suggest profile content, a selected project, or a presentation improvement.
+title: "[Suggestion]: "
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggestion
+      description: What should change or be added on the profile?
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Why
+      description: What does this improve for visitors?
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Reference
+      description: Optional URL or repository reference.
+    validations:
+      required: false
