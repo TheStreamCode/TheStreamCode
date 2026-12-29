@@ -7,6 +7,7 @@ All notable changes to the profile page are documented here. The format follows 
 ### Added
 
 - DeepSeek Harness downloads badge and complete plugin list in More open source work.
+- Refresh the DeepSeek Harness badge to 13,000+ monthly npm downloads.
 - Selected work list with project distribution links directly under the introduction.
 - Contribution, support, and security guidance for the profile repository.
 

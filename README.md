@@ -24,7 +24,7 @@
   <img src="https://img.shields.io/badge/6,500-Marketplace_installs-57606a?style=flat-square&labelColor=1f6feb" alt="6,500 Marketplace installs">
   <img src="https://img.shields.io/badge/2,600%2B-community_members-57606a?style=flat-square&labelColor=1f6feb" alt="2,600+ community members">
   <br>
-  <img src="https://img.shields.io/badge/12,000%2B-DeepSeek_Harness_monthly_npm_downloads-57606a?style=flat-square&labelColor=1f6feb" alt="12,000+ monthly npm downloads for DeepSeek Harness plugins">
+  <img src="https://img.shields.io/badge/13,000%2B-DeepSeek_Harness_monthly_npm_downloads-57606a?style=flat-square&labelColor=1f6feb" alt="13,000+ monthly npm downloads for DeepSeek Harness plugins">
 </p>
 
 Independent developer. I build open-source tooling for AI coding agents, editor extensions and local-first applications. I also run [Mikesoft](https://mikesoft.it), the studio where I work remotely with clients in Italy and worldwide, building websites and web applications.
