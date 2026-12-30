@@ -26,8 +26,6 @@ Available for full-time remote roles, contract work and consulting.
 
 ## Studio
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/studio-mark-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/studio-mark-light.svg" alt="Mikesoft logo" width="96"></picture></p>
-
 Websites, web applications, technical SEO and automation for businesses in Italy and worldwide, through [Mikesoft](https://mikesoft.it).
 
 ## Activity
