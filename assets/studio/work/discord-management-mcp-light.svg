@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="DISCORD-MANAGEMENT-MCP: Safe-by-default Discord management MCP server with JSON backups, restore planning and guarded mutations."><title>discord-management-mcp</title>
-<style>.d{transform-box:fill-box;transform-origin:center;animation:dot 1.9s ease-in-out infinite}.d2{animation-delay:0.2s}.d3{animation-delay:0.4s}@keyframes dot{0%,60%,100%{opacity:0.32;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>.d{transform-box:fill-box;transform-origin:center;animation:dot 1.6s ease-in-out infinite}.d2{animation-delay:0.18s}.d3{animation-delay:0.36s}@keyframes dot{0%,60%,100%{opacity:0.32;transform:translateY(0)}30%{opacity:1;transform:translateY(-5px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="1280" height="320" rx="16" fill="#FCFCFB"/>
 <rect x="1" y="1" width="1278" height="318" rx="15" fill="none" stroke="#E3E3DE" stroke-width="1.6"/>
 <rect x="63.5" y="80" width="6" height="6" rx="1" fill="#1F54D8"/>

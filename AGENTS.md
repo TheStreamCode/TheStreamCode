@@ -14,6 +14,7 @@ This repository renders the GitHub profile page for [TheStreamCode](https://gith
   - `work/` Selected work plates
   - `cast/` More open source work catalogue covers
   - `pillars-`, `client-work-`, `stack-`, `support-`, `contact-`, `credits-` programme cards
+  - `badges/` animated contact badges (email, LinkedIn, X, Mikesoft, GitHub), wrapped in links by the README
 - `scripts/generate-profile-stats.mjs` regenerates `profile/activity-{light,dark}.svg` from GitHub data, using outlined glyphs from `scripts/profile-stats-glyphs.json` (Instrument Sans display, captions and footer).
 - The synopsis card embeds the Mikesoft logo icon from mikesoft.it (`public/assets/brand/mikesoft-icon.svg` in the website repository), with the site clips and gradient stops unchanged.
 - `.github/workflows/` lints Markdown and refreshes the statistics on the `profile-stats` branch.
@@ -32,6 +33,8 @@ This repository renders the GitHub profile page for [TheStreamCode](https://gith
   separate paragraphs.
 - Keep every animated SVG self-contained: inline CSS animations only, no external scripts, fonts or
   network requests, and a `prefers-reduced-motion` rule that disables motion.
+- Every image on the page must animate. The contact links use the local animated badges under
+  `assets/studio/badges/`, never static third-party badge services.
 - Keep the light and dark variants of each asset in sync.
 - Keep links absolute and stable.
 - Artwork copy that also exists as text (metrics, counts, descriptions) must match the README alt

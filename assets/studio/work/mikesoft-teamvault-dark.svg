@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="MIKESOFT-TEAMVAULT: Private document management for WordPress with granular permissions and audit logs."><title>mikesoft-teamvault</title>
-<style>.breath{animation:breath 5s ease-in-out infinite}@keyframes breath{50%{opacity:0.75}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<style>.seal{transform-box:fill-box;transform-origin:center;animation:seal 3.2s ease-in-out infinite}@keyframes seal{0%,100%{transform:scale(.92)}50%{transform:scale(1.1)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="1280" height="320" rx="16" fill="#101112"/>
 <rect x="1" y="1" width="1278" height="318" rx="15" fill="none" stroke="#27292C" stroke-width="1.6"/>
 <rect x="63.5" y="80" width="6" height="6" rx="1" fill="#8AA6FF"/>
@@ -17,7 +17,7 @@
 <rect x="989" y="138" width="38" height="6" rx="3" fill="#F5F4F1" opacity="0.25"/>
 <rect x="989" y="154" width="46" height="6" rx="3" fill="#F5F4F1" opacity="0.2"/>
 <rect x="989" y="170" width="30" height="6" rx="3" fill="#F5F4F1" opacity="0.15"/>
-<g class="breath">
+<g class="seal">
 <circle cx="1035" cy="193" r="11" fill="#8AA6FF"/>
 <path d="M 1029 193 L 1033.5 197.5 L 1042 188" fill="none" stroke="#101112" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 </g>

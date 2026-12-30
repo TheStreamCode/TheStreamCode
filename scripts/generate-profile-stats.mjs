@@ -238,7 +238,7 @@ function activitySvg(themeName) {
 
   const parts = [];
   parts.push(
-    `<style>.scan{animation:scanRun 11s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:1}70%{transform:translateX(1088px);opacity:1}82%,100%{transform:translateX(1088px);opacity:0}}.dot{animation:dotPulse 3.8s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.45}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
+    `<style>.scan{animation:scanRun 8.5s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:1}70%{transform:translateX(1088px);opacity:1}82%,100%{transform:translateX(1088px);opacity:0}}.dot{transform-box:fill-box;transform-origin:center;animation:dotPulse 2.4s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.35)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
   );
   parts.push(`<rect width="${width}" height="${height}" rx="16" fill="${theme.bg}"/>`);
   parts.push(

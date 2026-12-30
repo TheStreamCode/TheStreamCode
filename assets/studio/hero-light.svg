@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 574" width="1280" height="574" role="img" aria-label="Mikesoft Studio presents Michael Gasperini, aka TheStreamCode. Open-source tooling for AI coding agents, editor extensions and local-first apps. Independent developer, open source, Italy."><title>Michael Gasperini, aka TheStreamCode</title>
 <style>
-.orbit{transform-box:fill-box;transform-origin:center;animation:spin 30s linear infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 20s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .caret{animation:blink 1.15s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}

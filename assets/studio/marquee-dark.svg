@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 146" width="1280" height="146" role="img" aria-label="By the numbers: 9 VS Code extensions, 66,000+ Open VSX downloads, 6,500 Marketplace installs, 2,600+ community members, 13,000+ monthly npm downloads for DeepSeek Harness plugins."><title>The studio in numbers</title>
 <style>
-.scan{animation:scanRun 10s cubic-bezier(.45,.05,.25,.95) infinite}
+.scan{animation:scanRun 7.5s cubic-bezier(.45,.05,.25,.95) infinite}
 @keyframes scanRun{0%{transform:translateX(0);opacity:0}9%{opacity:1}62%{transform:translateX(1080px);opacity:1}74%,100%{transform:translateX(1080px);opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="1280" height="146" rx="16" fill="#101112"/>

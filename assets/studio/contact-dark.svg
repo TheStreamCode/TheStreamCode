@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 200" width="1280" height="200" role="img" aria-label="Contact availability: available for full-time remote roles, contract work and consulting."><title>Availability</title>
 <style>
-.orbit{transform-box:fill-box;transform-origin:center;animation:spin 22s linear infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 14s linear infinite}
+.plane{transform-box:fill-box;transform-origin:center;animation:plane 4s ease-in-out infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+@keyframes plane{0%,100%{transform:translate(0,0) rotate(0deg)}50%{transform:translate(3px,-5px) rotate(3deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="1280" height="200" rx="16" fill="#101112"/>
 <rect x="1" y="1" width="1278" height="198" rx="15" fill="none" stroke="#27292C" stroke-width="1.6"/>
@@ -17,7 +19,9 @@
 <circle r="18" fill="none" stroke="#8AA6FF" stroke-opacity="0.4" stroke-width="1.2"/>
 <circle cx="0" cy="-26" r="4" fill="#8AA6FF"/>
 </g></g>
+<g class="plane">
 <path d="M 1208 42 L 1118 68 L 1162 76" fill="none" stroke="#F5F4F1" stroke-width="1.8" stroke-linejoin="round"/>
 <path d="M 1208 42 L 1162 76 L 1152 92" fill="none" stroke="#F5F4F1" stroke-width="1.8" stroke-linejoin="round"/>
 <circle cx="1208" cy="42" r="3.2" fill="#8AA6FF"/>
+</g>
 </svg>

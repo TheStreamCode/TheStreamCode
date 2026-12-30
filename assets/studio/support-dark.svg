@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" width="1280" height="380" role="img" aria-label="Sponsorship. Everything I publish here is open source. Sponsorship pays for the unglamorous part: issue triage, compatibility updates, documentation and steady releases. Monthly tiers start at 5 USD, and there is a one-time option if a project saved you some time. Not in a position to sponsor? A star, a clear issue or a documentation fix helps just as much. Become a sponsor on GitHub Sponsors."><title>Sponsorship</title>
 <style>
-.orbit{transform-box:fill-box;transform-origin:center;animation:spin 26s linear infinite}
+.orbit{transform-box:fill-box;transform-origin:center;animation:spin 15s linear infinite}
+.star{transform-box:fill-box;transform-origin:center;animation:turn 16s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+@keyframes turn{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <rect width="1280" height="380" rx="16" fill="#101112"/>
 <rect x="1" y="1" width="1278" height="378" rx="15" fill="none" stroke="#27292C" stroke-width="1.6"/>
@@ -21,5 +23,5 @@
 <circle r="62" fill="none" stroke="#F5F4F1" stroke-opacity="0.24" stroke-width="1.5"/>
 <circle cx="0" cy="-62" r="4.5" fill="#8AA6FF"/>
 </g></g>
-<path d="M 1040 126 L 1045.66 146.34 L 1066 152 L 1045.66 157.66 L 1040 178 L 1034.34 157.66 L 1014 152 L 1034.34 146.34 Z" fill="none" stroke="#8AA6FF" stroke-width="2.2" stroke-linejoin="round"/>
+<g class="star"><path d="M 1040 126 L 1045.66 146.34 L 1066 152 L 1045.66 157.66 L 1040 178 L 1034.34 157.66 L 1014 152 L 1034.34 146.34 Z" fill="none" stroke="#8AA6FF" stroke-width="2.2" stroke-linejoin="round"/></g>
 </svg>

@@ -65,11 +65,11 @@ Refreshed every Monday.
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/contact-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/contact-light.svg" alt="Contact availability: available for full-time remote roles, contract work and consulting." width="100%"></picture>
 
 <p align="center">
-  <a href="mailto:michael@mikesoft.it"><img src="https://img.shields.io/badge/EMAIL-michael@mikesoft.it-1F54D8?style=flat-square&labelColor=161616" alt="Email michael@mikesoft.it"></a>
-  <a href="https://www.linkedin.com/in/thestreamcode"><img src="https://img.shields.io/badge/LINKEDIN-thestreamcode-1F54D8?style=flat-square&labelColor=161616" alt="LinkedIn: thestreamcode"></a>
-  <a href="https://x.com/TheStreamCode"><img src="https://img.shields.io/badge/X-@TheStreamCode-1F54D8?style=flat-square&labelColor=161616" alt="X: @TheStreamCode"></a>
-  <a href="https://mikesoft.it"><img src="https://img.shields.io/badge/MIKESOFT-mikesoft.it-1F54D8?style=flat-square&labelColor=161616" alt="Mikesoft: mikesoft.it"></a>
-  <a href="https://github.com/TheStreamCode?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-all_repositories-1F54D8?style=flat-square&labelColor=161616" alt="All repositories on GitHub"></a>
+  <a href="mailto:michael@mikesoft.it"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/badges/email.svg" alt="Email michael@mikesoft.it"></a>
+  <a href="https://www.linkedin.com/in/thestreamcode"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/badges/linkedin.svg" alt="LinkedIn: thestreamcode"></a>
+  <a href="https://x.com/TheStreamCode"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/badges/x.svg" alt="X: @TheStreamCode"></a>
+  <a href="https://mikesoft.it"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/badges/mikesoft.svg" alt="Mikesoft: mikesoft.it"></a>
+  <a href="https://github.com/TheStreamCode?tab=repositories"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/badges/github.svg" alt="All repositories on GitHub"></a>
 </p>
 
 <a href="https://mikesoft.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/credits-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/credits-light.svg" alt="Maintained by Michael Gasperini (Mikesoft)." width="100%"></picture></a>
