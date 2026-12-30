@@ -13,6 +13,8 @@ All notable changes to the profile page are documented here. The format follows 
 
 ### Changed
 
+- Restructure the profile page into a compact programme: one cover card with the studio numbers and Mikesoft mark, paired selected work and catalogue cards, collapsed repository lists, a merged open-source and stack card, slim studio, support and activity cards, and plain-text credits.
+- Give every artwork a subject-specific animation and reuse outlined glyphs through `<use href>`, halving page height and asset weight.
 - Animate every image on the page, including the four open source catalogue covers, the synopsis logo and the contact badges, and replace the static shields badges with local animated SVGs.
 - Rebuild the profile page as an illustrated, animated light and dark programme in a minimal style, with cards for selected work, open source catalogue, pillars, client work, stack, activity, sponsorship, contact and credits.
 - Lead with distribution numbers and community activity, and describe the studio as local-first applications.

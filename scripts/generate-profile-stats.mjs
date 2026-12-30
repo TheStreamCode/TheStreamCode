@@ -228,7 +228,7 @@ function textSvg(text, key, size, x, y, fill, options = {}) {
 function activitySvg(themeName) {
   const theme = themes[themeName];
   const width = 1280;
-  const height = 236;
+  const height = 200;
   const metrics = [
     { label: `CONTRIBUTIONS SINCE ${firstContributionYear}`, value: activity.contributions },
     { label: "COMMIT CONTRIBUTIONS", value: activity.commits },
@@ -238,43 +238,43 @@ function activitySvg(themeName) {
 
   const parts = [];
   parts.push(
-    `<style>.scan{animation:scanRun 8.5s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:1}70%{transform:translateX(1088px);opacity:1}82%,100%{transform:translateX(1088px);opacity:0}}.dot{transform-box:fill-box;transform-origin:center;animation:dotPulse 2.4s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.35)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
+    `<style>.scan{animation:scanRun 8s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:1}70%{transform:translateX(1096px);opacity:1}82%,100%{transform:translateX(1096px);opacity:0}}.dot{transform-box:fill-box;transform-origin:center;animation:dotPulse 2.2s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.35)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
   );
   parts.push(`<rect width="${width}" height="${height}" rx="16" fill="${theme.bg}"/>`);
   parts.push(
     `<rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="15" fill="none" stroke="${theme.border}" stroke-width="1.6"/>`,
   );
 
-  parts.push(`<rect x="64" y="48.5" width="6" height="6" rx="1" fill="${theme.accent}"/>`);
-  parts.push(textSvg("GitHub activity", "IS6", 30, 82, 62, theme.ink).svg);
+  parts.push(`<rect x="64" y="39.8" width="6" height="6" rx="1" fill="${theme.accent}"/>`);
+  parts.push(textSvg("GitHub activity", "IS6", 26, 82, 52, theme.ink).svg);
   parts.push(
-    textSvg("VERIFIED THROUGH THE GITHUB GRAPHQL API", "IS5", 11, 1216, 54, theme.muted, {
-      ls: 1.7,
+    textSvg("VERIFIED THROUGH THE GITHUB GRAPHQL API", "IS5", 10.5, 1216, 45, theme.muted, {
+      ls: 1.6,
       anchor: "end",
     }).svg,
   );
   parts.push(
-    `<line x1="64" y1="80" x2="1216" y2="80" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
+    `<line x1="64" y1="66" x2="1216" y2="66" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
   );
   const columns = [64, 356, 648, 940];
   metrics.forEach((metric, index) => {
     const x = columns[index];
-    parts.push(textSvg(formatNumber(metric.value), "IS6", 42, x, 136, theme.ink).svg);
-    const labelWidth = measureText(metric.label, "IS5", 11, 1.5);
+    parts.push(textSvg(formatNumber(metric.value), "IS6", 36, x, 104, theme.ink).svg);
+    const labelWidth = measureText(metric.label, "IS5", 10.5, 1.4);
     if (x + labelWidth > (columns[index + 1] ?? width - 64) - 24) {
       throw new Error(`Metric label too wide: ${metric.label}`);
     }
-    parts.push(textSvg(metric.label, "IS5", 11, x, 162, theme.muted, { ls: 1.5 }).svg);
+    parts.push(textSvg(metric.label, "IS5", 10.5, x, 126, theme.muted, { ls: 1.4 }).svg);
   });
 
   parts.push(
-    `<line x1="64" y1="192" x2="1216" y2="192" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
+    `<line x1="64" y1="150" x2="1216" y2="150" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
   );
-  parts.push(`<circle class="dot" cx="68" cy="214" r="4" fill="${theme.accent}" opacity="0.45"/>`);
+  parts.push(`<circle class="dot" cx="67.5" cy="170.7" r="3.5" fill="${theme.accent}" opacity="0.55"/>`);
   parts.push(
-    textSvg(`Updated automatically · ${generatedDate}`, "IS4", 12.5, 84, 218.5, theme.muted).svg,
+    textSvg(`Updated automatically · ${generatedDate}`, "IS4", 12, 84, 175, theme.muted).svg,
   );
-  parts.push(`<rect class="scan" x="64" y="190.8" width="64" height="2.4" rx="1.2" fill="${theme.accent}"/>`);
+  parts.push(`<rect class="scan" x="64" y="148.8" width="56" height="2.4" rx="1.2" fill="${theme.accent}"/>`);
 
   return `<svg
     xmlns="http://www.w3.org/2000/svg"
