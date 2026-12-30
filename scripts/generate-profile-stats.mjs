@@ -230,10 +230,10 @@ function activitySvg(themeName) {
   const width = 1280;
   const height = 200;
   const metrics = [
-    { label: `CONTRIBUTIONS SINCE ${firstContributionYear}`, value: activity.contributions },
-    { label: "COMMIT CONTRIBUTIONS", value: activity.commits },
-    { label: "PULL REQUESTS", value: activity.pullRequests },
-    { label: "ORIGINAL PUBLIC REPOS", value: activity.repositories },
+    { label: `Contributions since ${firstContributionYear}`, value: activity.contributions },
+    { label: "Commits", value: activity.commits },
+    { label: "Pull requests", value: activity.pullRequests },
+    { label: "Public repos", value: activity.repositories },
   ];
 
   const parts = [];
@@ -245,34 +245,28 @@ function activitySvg(themeName) {
     `<rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="15" fill="none" stroke="${theme.border}" stroke-width="1.6"/>`,
   );
 
-  parts.push(`<rect x="64" y="39.8" width="6" height="6" rx="1" fill="${theme.accent}"/>`);
-  parts.push(textSvg("GitHub activity", "IS6", 26, 82, 52, theme.ink).svg);
+  parts.push(`<rect x="64" y="41" width="6" height="6" rx="1" fill="${theme.accent}"/>`);
+  parts.push(textSvg("GitHub activity", "IS6", 28, 82, 54, theme.ink).svg);
   parts.push(
-    textSvg("VERIFIED THROUGH THE GITHUB GRAPHQL API", "IS5", 10.5, 1216, 45, theme.muted, {
-      ls: 1.6,
-      anchor: "end",
-    }).svg,
-  );
-  parts.push(
-    `<line x1="64" y1="66" x2="1216" y2="66" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
+    `<line x1="64" y1="68" x2="1216" y2="68" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
   );
   const columns = [64, 356, 648, 940];
   metrics.forEach((metric, index) => {
     const x = columns[index];
-    parts.push(textSvg(formatNumber(metric.value), "IS6", 36, x, 104, theme.ink).svg);
-    const labelWidth = measureText(metric.label, "IS5", 10.5, 1.4);
+    parts.push(textSvg(formatNumber(metric.value), "IS6", 38, x, 108, theme.ink).svg);
+    const labelWidth = measureText(metric.label, "IS5", 14, 0.3);
     if (x + labelWidth > (columns[index + 1] ?? width - 64) - 24) {
       throw new Error(`Metric label too wide: ${metric.label}`);
     }
-    parts.push(textSvg(metric.label, "IS5", 10.5, x, 126, theme.muted, { ls: 1.4 }).svg);
+    parts.push(textSvg(metric.label, "IS5", 14, x, 132, theme.muted, { ls: 0.3 }).svg);
   });
 
   parts.push(
     `<line x1="64" y1="150" x2="1216" y2="150" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
   );
-  parts.push(`<circle class="dot" cx="67.5" cy="170.7" r="3.5" fill="${theme.accent}" opacity="0.55"/>`);
+  parts.push(`<circle class="dot" cx="67.6" cy="170.2" r="3.6" fill="${theme.accent}" opacity="0.55"/>`);
   parts.push(
-    textSvg(`Updated automatically · ${generatedDate}`, "IS4", 12, 84, 175, theme.muted).svg,
+    textSvg(`Updated automatically on ${generatedDate}`, "IS4", 13.5, 84, 175, theme.muted).svg,
   );
   parts.push(`<rect class="scan" x="64" y="148.8" width="56" height="2.4" rx="1.2" fill="${theme.accent}"/>`);
 

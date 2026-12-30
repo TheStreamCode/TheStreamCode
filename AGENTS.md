@@ -8,13 +8,13 @@ This repository renders the GitHub profile page for [TheStreamCode](https://gith
 
 - `README.md` is the rendered profile page: a light/dark illustrated programme assembled from animated SVG cards in a compact, minimal editorial style.
 - `assets/studio/` holds the artwork used by the page:
-  - `cover-{light,dark}.svg` single opening card: title, pitch, availability, Mikesoft logo icon in orbit and the studio metrics strip
-  - `work/` compact Selected work cards (640 x 236, two per row)
+  - `cover-{light,dark}.svg` single opening card (1280 x 580): title, pitch, availability, Mikesoft logo icon in orbit and the studio metrics strip
+  - `work/` compact Selected work cards (640 x 248, two per row)
   - `cast/` compact More open source work catalogue covers (640 x 220, two per row)
-  - `open-source-{light,dark}.svg` merged card: three open source pillars and the stack row
-  - `studio-{light,dark}.svg` slim client work card for Mikesoft
-  - `support-{light,dark}.svg` slim sponsorship card with the sponsor button
-  - `badges/` animated contact badges (email, LinkedIn, X, Mikesoft, GitHub), wrapped in links by the README
+  - `open-source-{light,dark}.svg` merged card (1280 x 320): three open source pillars and the stack row
+  - `studio-{light,dark}.svg` slim client work card for Mikesoft (1280 x 172)
+  - `support-{light,dark}.svg` slim sponsorship card with the sponsor button (1280 x 212)
+  - `badges/` animated contact badges (Email, LinkedIn, X, Mikesoft, GitHub), wrapped in links by the README
 - The synopsis details moved into the cover, whose orbit centre embeds the Mikesoft logo icon from mikesoft.it (`public/assets/brand/mikesoft-icon.svg` in the website repository), with the site clips and gradient stops unchanged.
 - `scripts/generate-profile-stats.mjs` regenerates `profile/activity-{light,dark}.svg` from GitHub data, using outlined glyphs from `scripts/profile-stats-glyphs.json` (Instrument Sans display, captions and footer).
 - `.github/workflows/` lints Markdown and refreshes the statistics on the `profile-stats` branch.
@@ -28,6 +28,12 @@ This repository renders the GitHub profile page for [TheStreamCode](https://gith
 - Keep the page compact: one cover card, paired 49% cards in two columns, collapsed repository lists
   under `<details>`, no separate credits image. Do not add sections or cards without removing weight
   elsewhere.
+- Use sentence case for visible labels, categories, counts, metrics and button text; keep capitals for
+  acronyms such as VS Code, CLI, MCP and npm. No decorative numbering: numbers appear only when they
+  count or sequence something.
+- Keep copy legible at GitHub's 49% column width: body at least 20 px and secondary labels at least
+  14 px on 640-wide cards; body at least 18 px, metric labels at least 14 px on full-width cards.
+  The filled cobalt button is reserved for the primary sponsor action.
 - Keep the statistics block generated. Do not hand-edit numbers that the script produces, and keep
   `scripts/profile-stats-glyphs.json` covering every character the generator emits.
 - The statistics marquee inside `assets/studio/cover-{light,dark}.svg` is maintained by hand; round

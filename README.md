@@ -32,13 +32,33 @@
 <details>
 <summary>Browse all repositories by family</summary>
 
-**DeepSeek Harness plugins** · [Abyssal Whale theme](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) · [Memory](https://github.com/TheStreamCode/dsh-memory) · [Muse Code provider](https://github.com/TheStreamCode/dsh-muse-code) · [Pod](https://github.com/TheStreamCode/dsh-pod) · [Prompt Enhancer](https://github.com/TheStreamCode/dsh-prompt-enhancer) · [Quick Search](https://github.com/TheStreamCode/dsh-search) · [Translator](https://github.com/TheStreamCode/dsh-translator)
-
-**Muse Code integrations** · [Hermes Agent](https://github.com/TheStreamCode/hermes-muse-code) · [OpenClaw](https://github.com/TheStreamCode/openclaw-muse-code) · [opencode](https://github.com/TheStreamCode/opencode-muse-auth)
-
-**Standalone VS Code launchers** · [Antigravity CLI](https://github.com/TheStreamCode/antigravity-cli-launcher) · [Codex CLI](https://github.com/TheStreamCode/codex-cli-launcher) · [GitHub Copilot CLI](https://github.com/TheStreamCode/github-copilot-cli-launcher) · [Grok Build](https://github.com/TheStreamCode/grok-build-launcher) · [Kilo CLI](https://github.com/TheStreamCode/vscode-kilo-cli-launcher) · [Kimi Code CLI](https://github.com/TheStreamCode/vscode-kimi-code-cli-launcher)
-
-**Other tools** · [Chutes model provider for VS Code](https://github.com/TheStreamCode/chutes-model-provider-vscode) · [Chutes usage monitor for VS Code](https://github.com/TheStreamCode/chutes-usage-vscode) · [Chutes media MCP](https://github.com/TheStreamCode/chutes-media-mcp) · [Copilot BYOK Switcher](https://github.com/TheStreamCode/copilot-byok-switcher) · [EasyPIVA](https://github.com/TheStreamCode/easypiva) · [Hermes Chutes provider](https://github.com/TheStreamCode/hermes-chutes-provider) · [OpenClaw Command Code](https://github.com/TheStreamCode/openclaw-command-code)
+- **DeepSeek Harness plugins**
+  - [Abyssal Whale theme](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale)
+  - [Memory](https://github.com/TheStreamCode/dsh-memory)
+  - [Muse Code provider](https://github.com/TheStreamCode/dsh-muse-code)
+  - [Pod](https://github.com/TheStreamCode/dsh-pod)
+  - [Prompt Enhancer](https://github.com/TheStreamCode/dsh-prompt-enhancer)
+  - [Quick Search](https://github.com/TheStreamCode/dsh-search)
+  - [Translator](https://github.com/TheStreamCode/dsh-translator)
+- **Muse Code integrations**
+  - [Hermes Agent](https://github.com/TheStreamCode/hermes-muse-code)
+  - [OpenClaw](https://github.com/TheStreamCode/openclaw-muse-code)
+  - [opencode](https://github.com/TheStreamCode/opencode-muse-auth)
+- **Standalone VS Code launchers**
+  - [Antigravity CLI](https://github.com/TheStreamCode/antigravity-cli-launcher)
+  - [Codex CLI](https://github.com/TheStreamCode/codex-cli-launcher)
+  - [GitHub Copilot CLI](https://github.com/TheStreamCode/github-copilot-cli-launcher)
+  - [Grok Build](https://github.com/TheStreamCode/grok-build-launcher)
+  - [Kilo CLI](https://github.com/TheStreamCode/vscode-kilo-cli-launcher)
+  - [Kimi Code CLI](https://github.com/TheStreamCode/vscode-kimi-code-cli-launcher)
+- **Other tools**
+  - [Chutes model provider for VS Code](https://github.com/TheStreamCode/chutes-model-provider-vscode)
+  - [Chutes usage monitor for VS Code](https://github.com/TheStreamCode/chutes-usage-vscode)
+  - [Chutes media MCP](https://github.com/TheStreamCode/chutes-media-mcp)
+  - [Copilot BYOK Switcher](https://github.com/TheStreamCode/copilot-byok-switcher)
+  - [EasyPIVA](https://github.com/TheStreamCode/easypiva)
+  - [Hermes Chutes provider](https://github.com/TheStreamCode/hermes-chutes-provider)
+  - [OpenClaw Command Code](https://github.com/TheStreamCode/openclaw-command-code)
 
 </details>
 

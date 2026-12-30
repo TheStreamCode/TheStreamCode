@@ -13,6 +13,7 @@ All notable changes to the profile page are documented here. The format follows 
 
 ### Changed
 
+- Refine the page typography for GitHub column widths: sentence-case labels, counts, metrics and buttons, larger body and secondary text, no decorative indices, a single filled primary sponsor button and scannable nested repository lists.
 - Refresh the studio metrics and project reach from live registries and repositories: 68,000+ Open VSX downloads, 6,600 Marketplace installs, 2,500+ community members, 15,000+ DeepSeek Harness monthly npm downloads, 2,900+ monthly downloads for chutes-build and 5,000+ downloads for mikesoft-teamvault.
 - Restructure the profile page into a compact programme: one cover card with the studio numbers and Mikesoft mark, paired selected work and catalogue cards, collapsed repository lists, a merged open-source and stack card, slim studio, support and activity cards, and plain-text credits.
 - Give every artwork a subject-specific animation and reuse outlined glyphs through `<use href>`, halving page height and asset weight.
