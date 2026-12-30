@@ -121,6 +121,42 @@ const activity = contributionCollections.reduce(
   },
 );
 
+const weeksWanted = 52;
+const recentFrom = new Date(
+  currentDate.getTime() - (weeksWanted * 7 - 1) * 24 * 60 * 60 * 1000,
+);
+const recentData = await graphQl(
+  `
+    query RecentActivity(
+      $login: String!
+      $from: DateTime!
+      $to: DateTime!
+    ) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            weeks {
+              contributionDays {
+                contributionCount
+                date
+              }
+            }
+          }
+        }
+      }
+    }
+  `,
+  { login: username, from: recentFrom.toISOString(), to: currentDate.toISOString() },
+);
+
+const rawWeeks = recentData.user.contributionsCollection.contributionCalendar.weeks.map(
+  (week) => week.contributionDays.reduce((sum, day) => sum + day.contributionCount, 0),
+);
+const weekly = rawWeeks.slice(-weeksWanted);
+if (weekly.length < 20) {
+  throw new Error(`Expected ${weeksWanted} contribution weeks, received ${weekly.length}.`);
+}
+
 const firstContributionYear = Math.min(...contributionYears);
 const generatedDate = new Intl.DateTimeFormat("en-GB", {
   day: "2-digit",
@@ -131,17 +167,13 @@ const generatedDate = new Intl.DateTimeFormat("en-GB", {
 
 const themes = {
   light: {
-    bg: "#FCFCFB",
-    border: "#E3E3DE",
-    ink: "#161616",
-    muted: "#8A8D90",
+    ink: "#1F2328",
+    muted: "#59636E",
     accent: "#1F54D8",
   },
   dark: {
-    bg: "#101112",
-    border: "#27292C",
-    ink: "#F5F4F1",
-    muted: "#83868A",
+    ink: "#E6EDF3",
+    muted: "#9198A1",
     accent: "#8AA6FF",
   },
 };
@@ -228,7 +260,7 @@ function textSvg(text, key, size, x, y, fill, options = {}) {
 function activitySvg(themeName) {
   const theme = themes[themeName];
   const width = 1280;
-  const height = 200;
+  const height = 196;
   const metrics = [
     { label: `Contributions since ${firstContributionYear}`, value: activity.contributions },
     { label: "Commits", value: activity.commits },
@@ -236,39 +268,61 @@ function activitySvg(themeName) {
     { label: "Public repos", value: activity.repositories },
   ];
 
+  const chartLeft = 64;
+  const chartRight = 1216;
+  const chartBase = 156;
+  const chartTop = 108;
+  const maxWeekly = Math.max(...weekly, 1);
+  const points = weekly.map((value, index) => {
+    const x = chartLeft + ((chartRight - chartLeft) * index) / (weekly.length - 1);
+    const y = chartBase - (value / maxWeekly) * (chartBase - chartTop);
+    return [x, y];
+  });
+  const linePath = "M " + points.map(([x, y]) => `${fmt(x)} ${fmt(y)}`).join(" L ");
+  const areaPath = `${linePath} L ${fmt(chartRight)} ${chartBase} L ${fmt(chartLeft)} ${chartBase} Z`;
+  const [lastX, lastY] = points[points.length - 1];
+
   const parts = [];
   parts.push(
-    `<style>.scan{animation:scanRun 8s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:1}70%{transform:translateX(1096px);opacity:1}82%,100%{transform:translateX(1096px);opacity:0}}.dot{transform-box:fill-box;transform-origin:center;animation:dotPulse 2.2s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.35)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
-  );
-  parts.push(`<rect width="${width}" height="${height}" rx="16" fill="${theme.bg}"/>`);
-  parts.push(
-    `<rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="15" fill="none" stroke="${theme.border}" stroke-width="1.6"/>`,
+    `<style>.scan{animation:scanRun 8s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:.55}68%{transform:translateX(1150px);opacity:.55}80%,100%{transform:translateX(1150px);opacity:0}}.dot{transform-box:fill-box;transform-origin:center;animation:dotPulse 2.2s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.4)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
   );
 
-  parts.push(`<rect x="64" y="41" width="6" height="6" rx="1" fill="${theme.accent}"/>`);
-  parts.push(textSvg("GitHub activity", "IS6", 28, 82, 54, theme.ink).svg);
-  parts.push(
-    `<line x1="64" y1="68" x2="1216" y2="68" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
-  );
   const columns = [64, 356, 648, 940];
   metrics.forEach((metric, index) => {
     const x = columns[index];
-    parts.push(textSvg(formatNumber(metric.value), "IS6", 38, x, 108, theme.ink).svg);
-    const labelWidth = measureText(metric.label, "IS5", 14, 0.3);
+    parts.push(textSvg(formatNumber(metric.value), "B6", 42, x, 54, theme.ink).svg);
+    const labelWidth = measureText(metric.label, "PM", 16, 0.2);
     if (x + labelWidth > (columns[index + 1] ?? width - 64) - 24) {
       throw new Error(`Metric label too wide: ${metric.label}`);
     }
-    parts.push(textSvg(metric.label, "IS5", 14, x, 132, theme.muted, { ls: 0.3 }).svg);
+    parts.push(textSvg(metric.label, "PM", 16, x, 78, theme.muted, { ls: 0.2 }).svg);
   });
 
   parts.push(
-    `<line x1="64" y1="150" x2="1216" y2="150" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
+    `<line x1="64" y1="94" x2="1216" y2="94" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
   );
-  parts.push(`<circle class="dot" cx="67.6" cy="170.2" r="3.6" fill="${theme.accent}" opacity="0.55"/>`);
+  parts.push(`<path d="${areaPath}" fill="${theme.accent}" opacity="0.08"/>`);
   parts.push(
-    textSvg(`Updated automatically on ${generatedDate}`, "IS4", 13.5, 84, 175, theme.muted).svg,
+    `<path d="${linePath}" fill="none" stroke="${theme.accent}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>`,
   );
-  parts.push(`<rect class="scan" x="64" y="148.8" width="56" height="2.4" rx="1.2" fill="${theme.accent}"/>`);
+  parts.push(
+    `<line x1="64" y1="${chartBase}" x2="1216" y2="${chartBase}" stroke="${theme.ink}" stroke-opacity="0.16" stroke-width="1.2"/>`,
+  );
+  parts.push(
+    `<rect class="scan" x="64" y="${chartTop - 2}" width="2.4" height="${chartBase - chartTop + 2}" rx="1.2" fill="${theme.accent}" opacity="0.55"/>`,
+  );
+  parts.push(
+    `<circle class="dot" cx="${fmt(lastX)}" cy="${fmt(lastY)}" r="4.4" fill="${theme.accent}" opacity="0.75"/>`,
+  );
+  parts.push(
+    textSvg("Last 52 weeks", "PM", 14.5, 64, 178, theme.muted, { ls: 0.2 }).svg,
+  );
+  parts.push(
+    textSvg(`Updated automatically on ${generatedDate}`, "PM", 14.5, 1216, 178, theme.muted, {
+      ls: 0.2,
+      anchor: "end",
+    }).svg,
+  );
 
   return `<svg
     xmlns="http://www.w3.org/2000/svg"
@@ -279,7 +333,7 @@ function activitySvg(themeName) {
     aria-labelledby="activity-title activity-description"
   >
     <title id="activity-title">${escapeXml(username)} GitHub activity</title>
-    <desc id="activity-description">Automatically updated contribution, commit, pull request, and public repository statistics.</desc>
+    <desc id="activity-description">Contribution activity over the last 52 weeks, with total contributions, commits, pull requests and original public repositories. Updated automatically from the GitHub GraphQL API.</desc>
     ${parts.join("\n    ")}
   </svg>
 `;
@@ -293,5 +347,5 @@ await Promise.all([
 ]);
 
 console.log(
-  `Generated profile statistics for ${username}: ${formatNumber(activity.contributions)} contributions, ${formatNumber(activity.commits)} commits, ${formatNumber(activity.pullRequests)} pull requests, and ${formatNumber(activity.repositories)} original public repositories.`,
+  `Generated profile statistics for ${username}: ${formatNumber(activity.contributions)} contributions, ${formatNumber(activity.commits)} commits, ${formatNumber(activity.pullRequests)} pull requests, ${formatNumber(activity.repositories)} original public repositories, ${weekly.length} weekly points.`,
 );
