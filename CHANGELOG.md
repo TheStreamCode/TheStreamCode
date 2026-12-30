@@ -13,6 +13,7 @@ All notable changes to the profile page are documented here. The format follows 
 
 ### Changed
 
+- Rebuild the profile page as an illustrated, animated light and dark programme in a minimal style, with cards for selected work, open source catalogue, pillars, client work, stack, activity, sponsorship, contact and credits.
 - Lead with distribution numbers and community activity, and describe the studio as local-first applications.
 - State the remote availability consistently with the CV and clarify the language chart label.
 - Use a static sponsor badge while the sponsor count is zero.

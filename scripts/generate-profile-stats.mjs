@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -9,9 +9,13 @@ if (!token) {
   throw new Error("GITHUB_TOKEN is required to generate profile statistics.");
 }
 
-const repositoryRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const scriptDirectory = dirname(fileURLToPath(import.meta.url));
+const repositoryRoot = resolve(scriptDirectory, "..");
 const outputDirectory = resolve(repositoryRoot, "profile");
 const graphQlEndpoint = "https://api.github.com/graphql";
+const glyphs = JSON.parse(
+  await readFile(resolve(scriptDirectory, "profile-stats-glyphs.json"), "utf8"),
+);
 
 async function graphQl(query, variables) {
   const response = await fetch(graphQlEndpoint, {
@@ -127,24 +131,18 @@ const generatedDate = new Intl.DateTimeFormat("en-GB", {
 
 const themes = {
   light: {
-    background: "#F6F8FA",
-    border: "#D0D7DE",
-    heading: "#1F2328",
-    muted: "#59636E",
-    primary: "#2563EB",
-    secondary: "#0EA5E9",
-    success: "#1A7F37",
-    divider: "#D8DEE4",
+    bg: "#FCFCFB",
+    border: "#E3E3DE",
+    ink: "#161616",
+    muted: "#8A8D90",
+    accent: "#1F54D8",
   },
   dark: {
-    background: "#0D1117",
-    border: "#30363D",
-    heading: "#F0F6FC",
-    muted: "#9198A1",
-    primary: "#60A5FA",
-    secondary: "#22D3EE",
-    success: "#3FB950",
-    divider: "#30363D",
+    bg: "#101112",
+    border: "#27292C",
+    ink: "#F5F4F1",
+    muted: "#83868A",
+    accent: "#8AA6FF",
   },
 };
 
@@ -161,78 +159,134 @@ function formatNumber(value) {
   return new Intl.NumberFormat("en-US").format(value);
 }
 
+function fmt(value) {
+  const rounded = Math.round(value * 100) / 100;
+  return String(rounded);
+}
+
 function cleanSvg(svg) {
   return svg.replace(/[ \t]+$/gm, "");
 }
 
-function brandMark(theme) {
-  return `
-    <g aria-hidden="true" transform="translate(32 27)">
-      <rect width="16" height="12" rx="3" fill="${theme.primary}" />
-      <rect x="19" width="10" height="12" rx="3" fill="${theme.secondary}" />
-      <rect y="15" width="10" height="8" rx="3" fill="${theme.secondary}" />
-      <rect x="13" y="15" width="16" height="8" rx="3" fill="${theme.primary}" />
-    </g>`;
+function getFont(key) {
+  const font = glyphs[key];
+  if (!font) {
+    throw new Error(`Missing outlined font ${key}.`);
+  }
+  return font;
+}
+
+function measureText(text, key, size, ls = 0) {
+  const font = getFont(key);
+  const scale = size / font.upem;
+  let total = 0;
+  for (const character of text) {
+    const glyph = font.glyphs[character];
+    if (!glyph) {
+      throw new Error(`Missing glyph ${JSON.stringify(character)} in ${key}.`);
+    }
+    total += glyph.a * scale + ls;
+  }
+  return text.length > 0 ? total - ls : total;
+}
+
+function textSvg(text, key, size, x, y, fill, options = {}) {
+  const { ls = 0, anchor = "start", extra = "" } = options;
+  const font = getFont(key);
+  const scale = size / font.upem;
+  const items = [];
+  let total = 0;
+  for (const character of text) {
+    const glyph = font.glyphs[character];
+    if (!glyph) {
+      throw new Error(`Missing glyph ${JSON.stringify(character)} in ${key}.`);
+    }
+    const advance = glyph.a * scale + ls;
+    items.push([glyph, advance]);
+    total += advance;
+  }
+  const width = text.length > 0 ? total - ls : total;
+  let cursor = x;
+  if (anchor === "middle") {
+    cursor = x - width / 2;
+  } else if (anchor === "end") {
+    cursor = x - width;
+  }
+  const parts = [`<g fill="${fill}"${extra ? ` ${extra}` : ""}>`];
+  for (const [glyph, advance] of items) {
+    if (glyph.d) {
+      parts.push(
+        `<path transform="translate(${fmt(cursor)} ${fmt(y)}) scale(${scale.toFixed(5)} ${(-scale).toFixed(5)})" d="${glyph.d}"/>`,
+      );
+    }
+    cursor += advance;
+  }
+  parts.push("</g>");
+  return { svg: parts.join(""), width };
 }
 
 function activitySvg(themeName) {
   const theme = themes[themeName];
+  const width = 1280;
+  const height = 236;
   const metrics = [
-    {
-      label: `CONTRIBUTIONS SINCE ${firstContributionYear}`,
-      value: activity.contributions,
-    },
+    { label: `CONTRIBUTIONS SINCE ${firstContributionYear}`, value: activity.contributions },
     { label: "COMMIT CONTRIBUTIONS", value: activity.commits },
     { label: "PULL REQUESTS", value: activity.pullRequests },
     { label: "ORIGINAL PUBLIC REPOS", value: activity.repositories },
   ];
 
-  const metricMarkup = metrics
-    .map((metric, index) => {
-      const x = 40 + index * 210;
-      const divider =
-        index === 0
-          ? ""
-          : `<line x1="${x - 20}" y1="104" x2="${x - 20}" y2="185" stroke="${theme.divider}" />`;
+  const parts = [];
+  parts.push(
+    `<style>.scan{animation:scanRun 11s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:1}70%{transform:translateX(1088px);opacity:1}82%,100%{transform:translateX(1088px);opacity:0}}.dot{animation:dotPulse 3.8s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.45}50%{opacity:1}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
+  );
+  parts.push(`<rect width="${width}" height="${height}" rx="16" fill="${theme.bg}"/>`);
+  parts.push(
+    `<rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="15" fill="none" stroke="${theme.border}" stroke-width="1.6"/>`,
+  );
 
-      return `
-        ${divider}
-        <text x="${x}" y="142" class="metric">${formatNumber(metric.value)}</text>
-        <text x="${x}" y="170" class="label">${escapeXml(metric.label)}</text>`;
-    })
-    .join("");
+  parts.push(`<rect x="64" y="48.5" width="6" height="6" rx="1" fill="${theme.accent}"/>`);
+  parts.push(textSvg("GitHub activity", "IS6", 30, 82, 62, theme.ink).svg);
+  parts.push(
+    textSvg("VERIFIED THROUGH THE GITHUB GRAPHQL API", "IS5", 11, 1216, 54, theme.muted, {
+      ls: 1.7,
+      anchor: "end",
+    }).svg,
+  );
+  parts.push(
+    `<line x1="64" y1="80" x2="1216" y2="80" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
+  );
+  const columns = [64, 356, 648, 940];
+  metrics.forEach((metric, index) => {
+    const x = columns[index];
+    parts.push(textSvg(formatNumber(metric.value), "IS6", 42, x, 136, theme.ink).svg);
+    const labelWidth = measureText(metric.label, "IS5", 11, 1.5);
+    if (x + labelWidth > (columns[index + 1] ?? width - 64) - 24) {
+      throw new Error(`Metric label too wide: ${metric.label}`);
+    }
+    parts.push(textSvg(metric.label, "IS5", 11, x, 162, theme.muted, { ls: 1.5 }).svg);
+  });
+
+  parts.push(
+    `<line x1="64" y1="192" x2="1216" y2="192" stroke="${theme.ink}" stroke-opacity="0.14" stroke-width="1.2"/>`,
+  );
+  parts.push(`<circle class="dot" cx="68" cy="214" r="4" fill="${theme.accent}" opacity="0.45"/>`);
+  parts.push(
+    textSvg(`Updated automatically · ${generatedDate}`, "IS4", 12.5, 84, 218.5, theme.muted).svg,
+  );
+  parts.push(`<rect class="scan" x="64" y="190.8" width="64" height="2.4" rx="1.2" fill="${theme.accent}"/>`);
 
   return `<svg
     xmlns="http://www.w3.org/2000/svg"
-    width="880"
-    height="230"
-    viewBox="0 0 880 230"
+    width="${width}"
+    height="${height}"
+    viewBox="0 0 ${width} ${height}"
     role="img"
     aria-labelledby="activity-title activity-description"
   >
     <title id="activity-title">${escapeXml(username)} GitHub activity</title>
     <desc id="activity-description">Automatically updated contribution, commit, pull request, and public repository statistics.</desc>
-    <defs>
-      <linearGradient id="activity-accent" x1="0" x2="1">
-        <stop stop-color="${theme.primary}" />
-        <stop offset="1" stop-color="${theme.secondary}" />
-      </linearGradient>
-    </defs>
-    <style>
-      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-      .heading { fill: ${theme.heading}; font-size: 22px; font-weight: 700; }
-      .muted { fill: ${theme.muted}; font-size: 13px; }
-      .metric { fill: ${theme.heading}; font-size: 30px; font-weight: 700; }
-      .label { fill: ${theme.muted}; font-size: 10px; font-weight: 600; letter-spacing: .6px; }
-    </style>
-    <rect x=".5" y=".5" width="879" height="229" rx="16" fill="${theme.background}" stroke="${theme.border}" />
-    <rect x="1" y="1" width="878" height="4" rx="2" fill="url(#activity-accent)" />
-    ${brandMark(theme)}
-    <text x="75" y="47" class="heading">GitHub activity</text>
-    <text x="75" y="69" class="muted">Verified through the GitHub GraphQL API</text>
-    ${metricMarkup}
-    <circle cx="40" cy="207" r="4" fill="${theme.success}" />
-    <text x="52" y="211" class="muted">Updated automatically · ${escapeXml(generatedDate)}</text>
+    ${parts.join("\n    ")}
   </svg>
 `;
 }
@@ -240,14 +294,8 @@ function activitySvg(themeName) {
 await mkdir(outputDirectory, { recursive: true });
 
 await Promise.all([
-  writeFile(
-    resolve(outputDirectory, "activity-light.svg"),
-    cleanSvg(activitySvg("light")),
-  ),
-  writeFile(
-    resolve(outputDirectory, "activity-dark.svg"),
-    cleanSvg(activitySvg("dark")),
-  ),
+  writeFile(resolve(outputDirectory, "activity-light.svg"), cleanSvg(activitySvg("light"))),
+  writeFile(resolve(outputDirectory, "activity-dark.svg"), cleanSvg(activitySvg("dark"))),
 ]);
 
 console.log(

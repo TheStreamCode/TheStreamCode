@@ -1,112 +1,75 @@
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/avatar.svg" alt="" width="64" align="absmiddle">
-  TheStreamCode
-  <br>
-  <sup>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/underline-dark.svg">
-      <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/underline-light.svg" alt="" width="273" height="4" align="top">
-    </picture>
-  </sup>
-</h1>
+<a href="https://mikesoft.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/hero-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/hero-light.svg" alt="Mikesoft Studio presents Michael Gasperini, aka TheStreamCode. Open-source tooling for AI coding agents, editor extensions and local-first apps. Independent developer, open source, Italy." width="100%"></picture></a>
 
-<p align="center">
-  <sub>Michael Gasperini</sub>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/marquee-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/marquee-light.svg" alt="By the numbers: 9 VS Code extensions, 66,000+ Open VSX downloads, 6,500 Marketplace installs, 2,600+ community members, 13,000+ monthly npm downloads for DeepSeek Harness plugins." width="100%"></picture>
 
-<p align="center">
-  Independent developer · Open source · Italy
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/9-VS_Code_extensions-57606a?style=flat-square&labelColor=1f6feb" alt="9 VS Code extensions">
-  <img src="https://img.shields.io/badge/66,000%2B-Open_VSX_downloads-57606a?style=flat-square&labelColor=1f6feb" alt="66,000+ Open VSX downloads">
-  <img src="https://img.shields.io/badge/6,500-Marketplace_installs-57606a?style=flat-square&labelColor=1f6feb" alt="6,500 Marketplace installs">
-  <img src="https://img.shields.io/badge/2,600%2B-community_members-57606a?style=flat-square&labelColor=1f6feb" alt="2,600+ community members">
-  <br>
-  <img src="https://img.shields.io/badge/13,000%2B-DeepSeek_Harness_monthly_npm_downloads-57606a?style=flat-square&labelColor=1f6feb" alt="13,000+ monthly npm downloads for DeepSeek Harness plugins">
-</p>
-
-Independent developer. I build open-source tooling for AI coding agents, editor extensions and local-first applications. I also run [Mikesoft](https://mikesoft.it), the studio where I work remotely with clients in Italy and worldwide, building websites and web applications.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/synopsis-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/synopsis-light.svg" alt="About the studio. Independent developer. I build open-source tooling for AI coding agents, editor extensions and local-first applications. I also run Mikesoft, the studio where I work remotely with clients in Italy and worldwide, building websites and web applications." width="100%"></picture>
 
 ## Selected work
 
-### [super-cli](https://github.com/TheStreamCode/super-cli)
+<a href="https://github.com/TheStreamCode/super-cli"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/super-cli-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/super-cli-light.svg" alt="super-cli, VS Code extension. One VS Code sidebar and terminal for 30+ coding agents. Zero runtime dependencies and no telemetry. 11,000+ downloads on Open VSX." width="100%"></picture></a>
 
-One VS Code sidebar and terminal for more than 30 coding agents, with zero runtime dependencies and no telemetry.<br>
-<sub>11,000+ downloads on [Open VSX](https://open-vsx.org/extension/mikesoft/vscode-super-cli)</sub>
+<a href="https://github.com/TheStreamCode/chutes-build"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/chutes-build-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/chutes-build-light.svg" alt="chutes-build, AI coding agent. Privacy-first coding agent for the Chutes ecosystem, with no telemetry and no self-update. 3,500+ npm downloads per month." width="100%"></picture></a>
 
-### [chutes-build](https://github.com/TheStreamCode/chutes-build)
+<a href="https://github.com/TheStreamCode/keysoft"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/keysoft-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/keysoft-light.svg" alt="keysoft, Android app. Offline-first password manager for Android, with no accounts and no cloud. On Google Play." width="100%"></picture></a>
 
-Privacy-first coding agent for the Chutes ecosystem, with no telemetry and no self-update.<br>
-<sub>3,500+ npm downloads per month</sub>
+<a href="https://github.com/TheStreamCode/mikesoft-teamvault"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/mikesoft-teamvault-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/mikesoft-teamvault-light.svg" alt="mikesoft-teamvault, WordPress plugin. Private document management for WordPress with granular permissions and audit logs. 4,500+ downloads on WordPress.org." width="100%"></picture></a>
 
-### [keysoft](https://github.com/TheStreamCode/keysoft)
+<a href="https://github.com/TheStreamCode/discord-management-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/discord-management-mcp-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/discord-management-mcp-light.svg" alt="discord-management-mcp, Discord MCP server. Safe-by-default Discord management MCP server with JSON backups, restore planning and guarded mutations. 600+ npm downloads per month." width="100%"></picture></a>
 
-Offline-first password manager for Android, with no accounts and no cloud.<br>
-<sub>On [Google Play](https://play.google.com/store/apps/details?id=it.mikesoft.keysoft)</sub>
-
-### [mikesoft-teamvault](https://github.com/TheStreamCode/mikesoft-teamvault)
-
-Private document management for WordPress with granular permissions and audit logs.<br>
-<sub>4,500+ downloads on [WordPress.org](https://wordpress.org/plugins/mikesoft-teamvault/)</sub>
-
-### [opencode-muse-auth](https://github.com/TheStreamCode/opencode-muse-auth)
-
-Muse Code authentication and model access for opencode.<br>
-<sub>400+ npm downloads per month</sub>
-
-### [chutes-media-mcp](https://github.com/TheStreamCode/chutes-media-mcp)
-
-MCP server and CLI for image, video, music and speech generation.<br>
-<sub>600+ npm downloads per month</sub>
+<a href="https://github.com/TheStreamCode/agentic-rd-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/agentic-rd-skill-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/work/agentic-rd-skill-light.svg" alt="agentic-rd-skill, Agent Skills package. Portable multi-agent research workflow for Codex, Claude Code and other coding agents. Runs in 5 coding agent hosts." width="100%"></picture></a>
 
 ## More open source work
 
-- **DeepSeek Harness plugins**: [Abyssal Whale theme](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale), [Memory](https://github.com/TheStreamCode/dsh-memory), [Muse Code provider](https://github.com/TheStreamCode/dsh-muse-code), [Pod](https://github.com/TheStreamCode/dsh-pod), [Prompt Enhancer](https://github.com/TheStreamCode/dsh-prompt-enhancer), [Quick Search](https://github.com/TheStreamCode/dsh-search) and [Translator](https://github.com/TheStreamCode/dsh-translator).
-- **Muse Code integrations**: [Hermes Agent](https://github.com/TheStreamCode/hermes-muse-code), [OpenClaw](https://github.com/TheStreamCode/openclaw-muse-code) and [opencode](https://github.com/TheStreamCode/opencode-muse-auth).
-- **Standalone VS Code launchers**: [Antigravity CLI](https://github.com/TheStreamCode/antigravity-cli-launcher), [Codex CLI](https://github.com/TheStreamCode/codex-cli-launcher), [GitHub Copilot CLI](https://github.com/TheStreamCode/github-copilot-cli-launcher), [Grok Build](https://github.com/TheStreamCode/grok-build-launcher), [Kilo CLI](https://github.com/TheStreamCode/vscode-kilo-cli-launcher) and [Kimi Code CLI](https://github.com/TheStreamCode/vscode-kimi-code-cli-launcher).
-- **Other tools**: [Agentic R&amp;D skill](https://github.com/TheStreamCode/agentic-rd-skill), [Chutes model provider for VS Code](https://github.com/TheStreamCode/chutes-model-provider-vscode), [Chutes usage monitor for VS Code](https://github.com/TheStreamCode/chutes-usage-vscode), [Copilot BYOK Switcher](https://github.com/TheStreamCode/copilot-byok-switcher), [Discord Management MCP](https://github.com/TheStreamCode/discord-management-mcp), [EasyPIVA](https://github.com/TheStreamCode/easypiva), [Hermes Chutes provider](https://github.com/TheStreamCode/hermes-chutes-provider) and [OpenClaw Command Code](https://github.com/TheStreamCode/openclaw-command-code).
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/cast/deepseek-harness-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/cast/deepseek-harness-light.svg" alt="DeepSeek Harness plugins. 7 plugins." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/cast/muse-code-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/cast/muse-code-light.svg" alt="Muse Code integrations. 3 integrations." width="49%"></picture>
+</p>
+
+**DeepSeek Harness plugins** · [Abyssal Whale theme](https://github.com/TheStreamCode/deepseek-harness-theme-abyssal-whale) · [Memory](https://github.com/TheStreamCode/dsh-memory) · [Muse Code provider](https://github.com/TheStreamCode/dsh-muse-code) · [Pod](https://github.com/TheStreamCode/dsh-pod) · [Prompt Enhancer](https://github.com/TheStreamCode/dsh-prompt-enhancer) · [Quick Search](https://github.com/TheStreamCode/dsh-search) · [Translator](https://github.com/TheStreamCode/dsh-translator)
+
+**Muse Code integrations** · [Hermes Agent](https://github.com/TheStreamCode/hermes-muse-code) · [OpenClaw](https://github.com/TheStreamCode/openclaw-muse-code) · [opencode](https://github.com/TheStreamCode/opencode-muse-auth)
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/cast/vscode-launchers-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/cast/vscode-launchers-light.svg" alt="Standalone VS Code launchers. 6 launchers." width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/cast/other-tools-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/cast/other-tools-light.svg" alt="Other tools. 7 tools." width="49%"></picture>
+</p>
+
+**Standalone VS Code launchers** · [Antigravity CLI](https://github.com/TheStreamCode/antigravity-cli-launcher) · [Codex CLI](https://github.com/TheStreamCode/codex-cli-launcher) · [GitHub Copilot CLI](https://github.com/TheStreamCode/github-copilot-cli-launcher) · [Grok Build](https://github.com/TheStreamCode/grok-build-launcher) · [Kilo CLI](https://github.com/TheStreamCode/vscode-kilo-cli-launcher) · [Kimi Code CLI](https://github.com/TheStreamCode/vscode-kimi-code-cli-launcher)
+
+**Other tools** · [Chutes model provider for VS Code](https://github.com/TheStreamCode/chutes-model-provider-vscode) · [Chutes usage monitor for VS Code](https://github.com/TheStreamCode/chutes-usage-vscode) · [Chutes media MCP](https://github.com/TheStreamCode/chutes-media-mcp) · [Copilot BYOK Switcher](https://github.com/TheStreamCode/copilot-byok-switcher) · [EasyPIVA](https://github.com/TheStreamCode/easypiva) · [Hermes Chutes provider](https://github.com/TheStreamCode/hermes-chutes-provider) · [OpenClaw Command Code](https://github.com/TheStreamCode/openclaw-command-code)
 
 ## Open source
 
-- **AI coding agents and model providers**: CLI launchers, MCP servers and provider plugins for tools such as Claude Code, Codex, GitHub Copilot, opencode and OpenClaw.
-- **Editor extensions**: VS Code tooling that puts agents and terminals one click away.
-- **Product engineering**: WordPress and Android projects, built with privacy-first and offline-first defaults.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/pillars-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/pillars-light.svg" alt="Open source in three parts. AI coding agents and model providers: CLI launchers, MCP servers and provider plugins for tools such as Claude Code, Codex, GitHub Copilot, opencode and OpenClaw. Editor extensions: VS Code tooling that puts agents and terminals one click away. Product engineering: WordPress and Android projects, built with privacy-first and offline-first defaults." width="100%"></picture>
 
 ## Client work
 
-Websites, web applications, technical SEO and automation for businesses in Italy and worldwide, through [Mikesoft](https://mikesoft.it).
+<a href="https://mikesoft.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/client-work-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/client-work-light.svg" alt="Client work. Websites, web applications, technical SEO and automation for businesses in Italy and worldwide, through Mikesoft. Visit mikesoft.it." width="100%"></picture></a>
 
 ## Stack
 
-TypeScript and Node.js, Rust for CLI tooling, PHP and WordPress, React Native, Astro and Next.js.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/stack-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/stack-light.svg" alt="Stack: TypeScript and Node.js, Rust for CLI tooling, PHP and WordPress, React Native, Astro and Next.js." width="100%"></picture>
 
 ## Activity
 
 Refreshed every Monday.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-dark.svg">
-  <img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-light.svg" alt="Recent contribution activity of TheStreamCode" width="880">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-light.svg" alt="Recent contribution activity of TheStreamCode" width="880"></picture>
 
 ## Support
 
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub_Sponsors-57606a?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TheStreamCode)
-
-Everything I publish here is open source. Sponsorship pays for the unglamorous part: issue triage, compatibility updates, documentation and steady releases. Monthly tiers start at 5 USD, and there is a one-time option if a project saved you some time.
-
-Not in a position to sponsor? A star, a clear issue or a documentation fix helps just as much.
+<a href="https://github.com/sponsors/TheStreamCode"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/support-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/support-light.svg" alt="Sponsorship. Everything I publish here is open source. Sponsorship pays for the unglamorous part: issue triage, compatibility updates, documentation and steady releases. Monthly tiers start at 5 USD, and there is a one-time option if a project saved you some time. Not in a position to sponsor? A star, a clear issue or a documentation fix helps just as much. Become a sponsor on GitHub Sponsors." width="100%"></picture></a>
 
 ## Contact
 
-[michael@mikesoft.it](mailto:michael@mikesoft.it) · [LinkedIn](https://www.linkedin.com/in/thestreamcode) · [X](https://x.com/TheStreamCode) · [Mikesoft](https://mikesoft.it) · [All repositories](https://github.com/TheStreamCode?tab=repositories)
-
-Available for full-time remote roles, contract work and consulting.
-
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/contact-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/contact-light.svg" alt="Contact availability: available for full-time remote roles, contract work and consulting." width="100%"></picture>
 
 <p align="center">
-  <sub>Maintained by <a href="https://mikesoft.it">Michael Gasperini (Mikesoft)</a></sub>
+  <a href="mailto:michael@mikesoft.it"><img src="https://img.shields.io/badge/EMAIL-michael@mikesoft.it-1F54D8?style=flat-square&labelColor=161616" alt="Email michael@mikesoft.it"></a>
+  <a href="https://www.linkedin.com/in/thestreamcode"><img src="https://img.shields.io/badge/LINKEDIN-thestreamcode-1F54D8?style=flat-square&labelColor=161616" alt="LinkedIn: thestreamcode"></a>
+  <a href="https://x.com/TheStreamCode"><img src="https://img.shields.io/badge/X-@TheStreamCode-1F54D8?style=flat-square&labelColor=161616" alt="X: @TheStreamCode"></a>
+  <a href="https://mikesoft.it"><img src="https://img.shields.io/badge/MIKESOFT-mikesoft.it-1F54D8?style=flat-square&labelColor=161616" alt="Mikesoft: mikesoft.it"></a>
+  <a href="https://github.com/TheStreamCode?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-all_repositories-1F54D8?style=flat-square&labelColor=161616" alt="All repositories on GitHub"></a>
 </p>
+
+<a href="https://mikesoft.it"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/credits-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/credits-light.svg" alt="Maintained by Michael Gasperini (Mikesoft)." width="100%"></picture></a>
