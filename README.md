@@ -4,18 +4,16 @@
 
 Available for full-time remote roles, contract work and consulting.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-light.svg" alt="System map. Editor extensions: 9 VS Code extensions, 68,000+ Open VSX downloads and 6,600 Marketplace installs. AI agents and models: chutes-build, discord-management-mcp and agentic-rd-skill. Local-first products: keysoft, mikesoft-teamvault and 5,000+ WordPress downloads. Signals converge on the Mikesoft studio." width="100%"></picture>
+<picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-light.svg" alt="System map. Editor extensions: 9 VS Code extensions, 68,000+ Open VSX downloads and 6,600 Marketplace installs. AI agents and models: chutes-build, discord-management-mcp and agentic-rd-skill. Local-first products: keysoft, mikesoft-teamvault and 5,000+ WordPress downloads. Signals converge on the Mikesoft studio." width="100%"></picture>
 
 ## Selected work
 
-| Project | What it does | Reach |
-| :--- | :--- | ---: |
-| [super-cli](https://github.com/TheStreamCode/super-cli) | One VS Code sidebar and terminal for 30+ coding agents. Zero runtime dependencies and no telemetry. | [11,000+ downloads on Open VSX](https://open-vsx.org/extension/mikesoft/vscode-super-cli) |
-| [chutes-build](https://github.com/TheStreamCode/chutes-build) | Privacy-first coding agent for the Chutes ecosystem, with no telemetry and no self-update. | [2,900+ npm downloads per month](https://www.npmjs.com/package/chutes-build) |
-| [keysoft](https://github.com/TheStreamCode/keysoft) | Offline-first password manager for Android, with no accounts and no cloud. | [On Google Play](https://play.google.com/store/apps/details?id=it.mikesoft.keysoft) |
-| [mikesoft-teamvault](https://github.com/TheStreamCode/mikesoft-teamvault) | Private document management for WordPress with granular permissions and audit logs. | [5,000+ downloads on WordPress.org](https://wordpress.org/plugins/mikesoft-teamvault/) |
-| [discord-management-mcp](https://github.com/TheStreamCode/discord-management-mcp) | Safe-by-default Discord management MCP server with JSON backups, restore planning and guarded mutations. | [600+ npm downloads per month](https://www.npmjs.com/package/discord-management-mcp) |
-| [agentic-rd-skill](https://github.com/TheStreamCode/agentic-rd-skill) | Portable multi-agent research workflow for Codex, Claude Code and other coding agents. | Supports 5 coding agent hosts |
+- **[super-cli](https://github.com/TheStreamCode/super-cli)**: One VS Code sidebar and terminal for 30+ coding agents. Zero runtime dependencies and no telemetry.<br>[11,000+ downloads on Open VSX](https://open-vsx.org/extension/mikesoft/vscode-super-cli)
+- **[chutes-build](https://github.com/TheStreamCode/chutes-build)**: Privacy-first coding agent for the Chutes ecosystem, with no telemetry and no self-update.<br>[2,900+ npm downloads per month](https://www.npmjs.com/package/chutes-build)
+- **[keysoft](https://github.com/TheStreamCode/keysoft)**: Offline-first password manager for Android, with no accounts and no cloud.<br>[On Google Play](https://play.google.com/store/apps/details?id=it.mikesoft.keysoft)
+- **[mikesoft-teamvault](https://github.com/TheStreamCode/mikesoft-teamvault)**: Private document management for WordPress with granular permissions and audit logs.<br>[5,000+ downloads on WordPress.org](https://wordpress.org/plugins/mikesoft-teamvault/)
+- **[discord-management-mcp](https://github.com/TheStreamCode/discord-management-mcp)**: Safe-by-default Discord management MCP server with JSON backups, restore planning and guarded mutations.<br>[600+ npm downloads per month](https://www.npmjs.com/package/discord-management-mcp)
+- **[agentic-rd-skill](https://github.com/TheStreamCode/agentic-rd-skill)**: Portable multi-agent research workflow for Codex, Claude Code and other coding agents.<br>Supports 5 coding agent hosts
 
 ## More open source work
 
@@ -32,7 +30,7 @@ Websites, web applications, technical SEO and automation for businesses in Italy
 
 Refreshed every Monday.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-light.svg" alt="Contribution activity over the last 52 weeks with total contributions, commits, pull requests and original public repositories." width="880"></picture>
+<picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-mobile.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/profile-stats/profile/activity-light.svg" alt="Contribution activity over the last 52 weeks with total contributions, commits, pull requests and original public repositories." width="880"></picture>
 
 ## Support
 

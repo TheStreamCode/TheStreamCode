@@ -13,6 +13,7 @@ All notable changes to the profile page are documented here. The format follows 
 
 ### Changed
 
+- Optimize the profile page for mobile: compact stacked system map and activity ledger below 1012 px through width-based picture sources, a list instead of the selected work table, and reach links on their own line.
 - Remove the repeated Mikesoft mark from Studio so the logo appears once, as the system map hub.
 - Rebuild the profile page as Signal Atlas: native Markdown for the introduction, selected work table, repository lists, support and contact, with three transparent animated figures: system map, Mikesoft mark and activity ledger.
 - Replace the boxed activity card with a 52-week contribution sparkline and totals from the GitHub GraphQL API, drawn on the GitHub surface without a frame.
