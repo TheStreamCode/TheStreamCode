@@ -13,6 +13,7 @@ All notable changes to the profile page are documented here. The format follows 
 
 ### Changed
 
+- Replace the stretched mobile panel with phone (360 wide) and tablet (600 wide) figures authored for GitHub's column widths, borderless on a flat GitHub canvas surface, and move each selected work reach link onto a quiet caption line.
 - Optimize the profile page for mobile: compact stacked system map and activity ledger below 1012 px through width-based picture sources, a list instead of the selected work table, and reach links on their own line.
 - Remove the repeated Mikesoft mark from Studio so the logo appears once, as the system map hub.
 - Rebuild the profile page as Signal Atlas: native Markdown for the introduction, selected work table, repository lists, support and contact, with three transparent animated figures: system map, Mikesoft mark and activity ledger.

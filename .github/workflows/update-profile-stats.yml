@@ -34,7 +34,8 @@ jobs:
           git diff --check
           test -s profile/activity-light.svg
           test -s profile/activity-dark.svg
-          test -s profile/activity-mobile.svg
+          test -s profile/activity-phone.svg
+          test -s profile/activity-tablet.svg
 
       - name: Publish refreshed cards
         shell: bash

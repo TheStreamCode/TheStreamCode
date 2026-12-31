@@ -339,83 +339,110 @@ function activitySvg(themeName) {
 `;
 }
 
-function activityMobileSvg() {
-  const width = 640;
-  const height = 376;
-  const chartLeft = 28;
-  const chartRight = 612;
-  const chartBase = 308;
-  const chartTop = 252;
+
+function cssVarsToStyle(svg) {
+  return svg.replace(/ (fill|stroke)="(var\([^"]+\))"/g, ' style="$1:$2"');
+}
+
+function activityCompactSvg(kind) {
+  const cfg =
+    kind === "phone"
+      ? {
+          w: 360, h: 244, pad: 20,
+          bigSize: 46, bigY: 54, labelSize: 16, labelY: 78, ruleY: 94,
+          cols: [20, 98, 226], valSize: 26, valY: 125, labSize: 15, labY: 146,
+          capSize: 15, capY: 176, chartTop: 192, chartBase: 226, lineW: 2.4, dotR: 4, scanW: 2.4,
+        }
+      : {
+          w: 600, h: 424, pad: 32,
+          bigSize: 56, bigY: 94, labelSize: 22, labelY: 132, ruleY: 160,
+          cols: [32, 224, 416], valSize: 40, valY: 214, labSize: 20, labY: 242,
+          capSize: 19, capY: 300, chartTop: 330, chartBase: 400, lineW: 3, dotR: 5, scanW: 3,
+        };
+  const { w, h, pad } = cfg;
+  const right = w - pad;
+  const chartLeft = pad;
+  const chartRight = right;
   const maxWeekly = Math.max(...weekly, 1);
   const points = weekly.map((value, index) => {
     const x = chartLeft + ((chartRight - chartLeft) * index) / (weekly.length - 1);
-    const y = chartBase - (value / maxWeekly) * (chartBase - chartTop);
+    const y = cfg.chartBase - (value / maxWeekly) * (cfg.chartBase - cfg.chartTop);
     return [x, y];
   });
   const linePath = "M " + points.map(([x, y]) => `${fmt(x)} ${fmt(y)}`).join(" L ");
-  const areaPath = `${linePath} L ${fmt(chartRight)} ${chartBase} L ${fmt(chartLeft)} ${chartBase} Z`;
+  const areaPath = `${linePath} L ${fmt(chartRight)} ${cfg.chartBase} L ${fmt(chartLeft)} ${cfg.chartBase} Z`;
   const [lastX, lastY] = points[points.length - 1];
+  const scanTravel = chartRight - chartLeft;
+  const scanHeight = cfg.chartBase - cfg.chartTop + 2;
+  const bigLabel = `Contributions since ${firstContributionYear}`;
+
+  if (pad + measureText(bigLabel, "PM", cfg.labelSize) > right) {
+    throw new Error(`Compact label too wide (${kind}): ${bigLabel}`);
+  }
+  const captionLeft = "Last 52 weeks";
+  const captionRight = `Updated ${generatedDate}`;
+  if (
+    pad +
+      measureText(captionLeft, "PM", cfg.capSize) +
+      24 +
+      measureText(captionRight, "PM", cfg.capSize) >
+    right
+  ) {
+    throw new Error(`Compact captions collide (${kind}).`);
+  }
 
   const parts = [];
   parts.push(
-    `<style>:root{--bg:#FFFFFF;--border:#D1D9E0;--ink:#1F2328;--muted:#59636E;--accent:#1F54D8}@media (prefers-color-scheme: dark){:root{--bg:#161B22;--border:#30363D;--ink:#E6EDF3;--muted:#9198A1;--accent:#8AA6FF}}.scan{animation:scanRun 6s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:.55}68%{transform:translateX(584px);opacity:.55}80%,100%{transform:translateX(584px);opacity:0}}.dot{transform-box:fill-box;transform-origin:center;animation:dotPulse 2.2s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.4)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
-  );
-  parts.push(`<rect width="${width}" height="${height}" rx="16" fill="var(--bg)"/>`);
-  parts.push(
-    `<rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="15" fill="none" stroke="var(--border)" stroke-width="1.6"/>`,
+    `<style>:root{--bg:#FFFFFF;--ink:#1F2328;--muted:#59636E;--accent:#1F54D8}@media (prefers-color-scheme: dark){:root{--bg:#0D1117;--ink:#E6EDF3;--muted:#9198A1;--accent:#8AA6FF}}.scan{animation:scanRun 6s cubic-bezier(.45,.05,.25,.95) infinite}@keyframes scanRun{0%{transform:translateX(0);opacity:0}8%{opacity:.55}68%{transform:translateX(${fmt(scanTravel)}px);opacity:.55}80%,100%{transform:translateX(${fmt(scanTravel)}px);opacity:0}}.dot{transform-box:fill-box;transform-origin:center;animation:dotPulse 2.2s ease-in-out infinite}@keyframes dotPulse{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.4)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>`,
   );
 
-  parts.push(textSvg(formatNumber(activity.contributions), "B6", 64, 28, 78, "var(--ink)").svg);
+  parts.push(`<rect width="${w}" height="${h}" fill="var(--bg)"/>`);
+  parts.push(textSvg(formatNumber(activity.contributions), "B6", cfg.bigSize, pad, cfg.bigY, "var(--ink)").svg);
+  parts.push(textSvg(bigLabel, "PM", cfg.labelSize, pad, cfg.labelY, "var(--muted)").svg);
   parts.push(
-    textSvg(`Contributions since ${firstContributionYear}`, "PM", 24, 28, 110, "var(--muted)", {
-      ls: 0.2,
-    }).svg,
-  );
-  parts.push(
-    `<line x1="28" y1="130" x2="612" y2="130" stroke="var(--ink)" stroke-opacity="0.14" stroke-width="1.4"/>`,
+    `<line x1="${pad}" y1="${cfg.ruleY}" x2="${right}" y2="${cfg.ruleY}" stroke="var(--ink)" stroke-opacity="0.14" stroke-width="1.2"/>`,
   );
 
-  const columns = [28, 224, 424];
   const secondary = [
     { label: "Commits", value: activity.commits },
     { label: "Pull requests", value: activity.pullRequests },
     { label: "Public repos", value: activity.repositories },
   ];
   secondary.forEach((metric, index) => {
-    const x = columns[index];
-    parts.push(textSvg(formatNumber(metric.value), "B6", 46, x, 174, "var(--ink)").svg);
-    const labelWidth = measureText(metric.label, "PM", 24, 0.2);
-    if (x + labelWidth > (columns[index + 1] ?? width - 28) - 6) {
-      throw new Error(`Metric label too wide: ${metric.label}`);
+    const x = cfg.cols[index];
+    parts.push(textSvg(formatNumber(metric.value), "B6", cfg.valSize, x, cfg.valY, "var(--ink)").svg);
+    const labelWidth = measureText(metric.label, "PM", cfg.labSize);
+    const bound = (cfg.cols[index + 1] ?? right) - 6;
+    if (x + labelWidth > bound) {
+      throw new Error(`Compact metric label too wide (${kind}): ${metric.label}`);
     }
-    parts.push(textSvg(metric.label, "PM", 24, x, 202, "var(--muted)", { ls: 0.2 }).svg);
+    parts.push(textSvg(metric.label, "PM", cfg.labSize, x, cfg.labY, "var(--muted)").svg);
   });
 
-  parts.push(textSvg("Last 52 weeks", "PM", 22, 28, 238, "var(--muted)", { ls: 0.2 }).svg);
-  parts.push(`<path d="${areaPath}" fill="var(--accent)" opacity="0.10"/>`);
+  parts.push(textSvg(captionLeft, "PM", cfg.capSize, pad, cfg.capY, "var(--muted)").svg);
   parts.push(
-    `<path d="${linePath}" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`,
-  );
-  parts.push(
-    `<line x1="28" y1="${chartBase}" x2="612" y2="${chartBase}" stroke="var(--ink)" stroke-opacity="0.16" stroke-width="1.2"/>`,
-  );
-  parts.push(
-    `<rect class="scan" x="28" y="${chartTop - 2}" width="2.6" height="${chartBase - chartTop + 2}" rx="1.3" fill="var(--accent)" opacity="0.55"/>`,
-  );
-  parts.push(
-    `<circle class="dot" cx="${fmt(lastX)}" cy="${fmt(lastY)}" r="5" fill="var(--accent)" opacity="0.8"/>`,
-  );
-  parts.push(
-    textSvg(`Updated automatically on ${generatedDate}`, "PM", 22, 28, 348, "var(--muted)", {
-      ls: 0.2,
-    }).svg,
+    textSvg(captionRight, "PM", cfg.capSize, right, cfg.capY, "var(--muted)", { anchor: "end" }).svg,
   );
 
-  return `<svg
+  parts.push(`<path d="${areaPath}" fill="var(--accent)" opacity="0.10"/>`);
+  parts.push(
+    `<path d="${linePath}" fill="none" stroke="var(--accent)" stroke-width="${cfg.lineW}" stroke-linecap="round" stroke-linejoin="round"/>`,
+  );
+  parts.push(
+    `<line x1="${chartLeft}" y1="${cfg.chartBase}" x2="${chartRight}" y2="${cfg.chartBase}" stroke="var(--ink)" stroke-opacity="0.16" stroke-width="1.2"/>`,
+  );
+  parts.push(
+    `<rect class="scan" x="${chartLeft}" y="${cfg.chartTop - 2}" width="${cfg.scanW}" height="${scanHeight}" rx="${fmt(cfg.scanW / 2)}" fill="var(--accent)" opacity="0.55"/>`,
+  );
+  parts.push(
+    `<circle class="dot" cx="${fmt(lastX)}" cy="${fmt(lastY)}" r="${cfg.dotR}" fill="var(--accent)" opacity="0.8"/>`,
+  );
+
+  const svg = `<svg
     xmlns="http://www.w3.org/2000/svg"
-    width="${width}"
-    height="${height}"
-    viewBox="0 0 ${width} ${height}"
+    width="${w}"
+    height="${h}"
+    viewBox="0 0 ${w} ${h}"
     role="img"
     aria-labelledby="activity-title activity-description"
   >
@@ -424,6 +451,7 @@ function activityMobileSvg() {
     ${parts.join("\n    ")}
   </svg>
 `;
+  return cssVarsToStyle(svg);
 }
 
 await mkdir(outputDirectory, { recursive: true });
@@ -431,7 +459,8 @@ await mkdir(outputDirectory, { recursive: true });
 await Promise.all([
   writeFile(resolve(outputDirectory, "activity-light.svg"), cleanSvg(activitySvg("light"))),
   writeFile(resolve(outputDirectory, "activity-dark.svg"), cleanSvg(activitySvg("dark"))),
-  writeFile(resolve(outputDirectory, "activity-mobile.svg"), cleanSvg(activityMobileSvg())),
+  writeFile(resolve(outputDirectory, "activity-phone.svg"), cleanSvg(activityCompactSvg("phone"))),
+  writeFile(resolve(outputDirectory, "activity-tablet.svg"), cleanSvg(activityCompactSvg("tablet"))),
 ]);
 
 console.log(
