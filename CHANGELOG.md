@@ -13,6 +13,7 @@ All notable changes to the profile page are documented here. The format follows 
 
 ### Changed
 
+- Generalize the profile around the full practice: web and e-commerce, software and apps, AI and automation, and open source, with client work alongside the open-source selection.
 - Replace the stretched mobile panel with phone (360 wide) and tablet (600 wide) figures authored for GitHub's column widths, borderless on a flat GitHub canvas surface, and move each selected work reach link onto a quiet caption line.
 - Optimize the profile page for mobile: compact stacked system map and activity ledger below 1012 px through width-based picture sources, a list instead of the selected work table, and reach links on their own line.
 - Remove the repeated Mikesoft mark from Studio so the logo appears once, as the system map hub.

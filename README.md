@@ -1,12 +1,14 @@
 # Michael Gasperini
 
-**aka TheStreamCode**. Independent developer in Italy. I build open-source tooling for AI coding agents, editor extensions and local-first apps. I also run [Mikesoft](https://mikesoft.it), the studio where I work remotely with clients in Italy and worldwide.
+**aka TheStreamCode**. Independent developer and founder of [Mikesoft](https://mikesoft.it) in Italy. I design and build digital products end to end: websites, e-commerce, web and mobile apps, custom software, AI agents and automation. I work remotely with clients in Italy and worldwide, and I publish open source developer tools.
 
 Available for full-time remote roles, contract work and consulting.
 
-<picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-phone.svg"><source media="(min-width: 481px) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-tablet.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-light.svg" alt="System map. Editor extensions: 9 VS Code extensions, 68,000+ Open VSX downloads and 6,600 Marketplace installs. AI agents and models: chutes-build, discord-management-mcp and agentic-rd-skill. Local-first products: keysoft, mikesoft-teamvault and 5,000+ WordPress downloads. Signals converge on the Mikesoft studio." width="100%"></picture>
+<picture><source media="(max-width: 480px)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-phone.svg"><source media="(min-width: 481px) and (max-width: 1011px)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-tablet.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-dark.svg"><img src="https://raw.githubusercontent.com/TheStreamCode/TheStreamCode/main/assets/studio/system-map-light.svg" alt="Capabilities map. Web and e-commerce: websites, online stores, SEO and content. Software and apps: web apps, mobile apps and custom software. AI and automation: AI agents, MCP servers and workflow automation. Open source: extensions, CLI tools, plugins and local-first apps. Signals converge on the Mikesoft studio." width="100%"></picture>
 
 ## Selected work
+
+Open-source projects I build and maintain. Client websites, e-commerce and software are on [mikesoft.it](https://mikesoft.it).
 
 - **[super-cli](https://github.com/TheStreamCode/super-cli)**: One VS Code sidebar and terminal for 30+ coding agents. Zero runtime dependencies and no telemetry.<br><sub>[11,000+ downloads on Open VSX](https://open-vsx.org/extension/mikesoft/vscode-super-cli)</sub>
 - **[chutes-build](https://github.com/TheStreamCode/chutes-build)**: Privacy-first coding agent for the Chutes ecosystem, with no telemetry and no self-update.<br><sub>[2,900+ npm downloads per month](https://www.npmjs.com/package/chutes-build)</sub>
@@ -24,7 +26,7 @@ Available for full-time remote roles, contract work and consulting.
 
 ## Studio
 
-Websites, web applications, technical SEO and automation for businesses in Italy and worldwide, through [Mikesoft](https://mikesoft.it).
+Mikesoft is my studio in Italy. I follow projects from first idea to launch and ongoing care, with branding, SEO and marketing alongside the build. I work remotely with businesses in Italy and worldwide.
 
 ## Activity
 
